@@ -118,6 +118,10 @@ harness = false
 name = "pooling_alloc_near_oom"
 harness = false
 
+[[example]]
+name = "guest_debug_memfd"
+required-features = ["cranelift", "debug", "wat"]
+
 # =============================================================================
 #
 # Features for the Wasmtime crate.
